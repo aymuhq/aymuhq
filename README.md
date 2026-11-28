@@ -1,5 +1,3 @@
-[![Aymu](https://aymu.dev/brand/aymu-logo.svg)](https://aymu.dev)
-
 # Aymu
 
 Professionally designed Astro website templates and sections.

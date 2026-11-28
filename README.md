@@ -1,16 +1,23 @@
-## Hi there 👋
+[![Aymu](https://aymu.dev/brand/aymu-logo.svg)](https://aymu.dev)
 
-<!--
-**aymuhq/aymuhq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Aymu
 
-Here are some ideas to get you started:
+Professionally designed Astro website templates and sections.
+Build them with your AI tool, or download the original Astro source.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How it works
+
+- **Templates**: full multi-page Astro projects with Tailwind CSS.
+- **Sections**: standalone Astro sections you add to a site you already have.
+- **Your AI agent installs it**: copy the prompt from a product page, sign in, and your agent adds it with the Aymu MCP server or the CLI.
+
+```bash
+npx aymu add <product-id>
+```
+
+Every install comes from the same signed, immutable release, and nothing in your project is overwritten without a preview first.
+
+## Links
+
+- Website: [aymu.dev](https://aymu.dev)
+- Support: [support@aymu.dev](mailto:support@aymu.dev)
